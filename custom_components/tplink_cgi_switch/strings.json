@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "添加 TP-Link PoE 交换机",
+        "data": {
+          "name": "名称",
+          "host": "主机地址（如 http://<设备地址>）",
+          "username": "用户名（通常 <管理员账号>）",
+          "password": "密码（明文或已加密均可）",
+          "update_interval": "更新间隔（秒）"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "重新设定交换机",
+        "data": {
+          "name": "名称",
+          "host": "主机地址（如 http://<设备地址>）",
+          "username": "用户名（通常 <管理员账号>）",
+          "password": "密码（明文或已加密均可）",
+          "update_interval": "更新间隔（秒）"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add TP-Link PoE Switch",
+        "data": {
+          "name": "Name",
+          "host": "Host (e.g. http://<设备地址>)",
+          "username": "Username (usually <管理员账号>)",
+          "password": "Password (plain or obfuscated)",
+          "update_interval": "Update interval (seconds)"
+        }
+      }
+    },
+    "error": {}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Reconfigure switch",
+        "data": {
+          "name": "Name",
+          "host": "Host (e.g. http://<设备地址>)",
+          "username": "Username (usually <管理员账号>)",
+          "password": "Password (plain or obfuscated)",
+          "update_interval": "Update interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": { "poe_port": { "name": "PoE port {port}" } },
+    "button": { "poe_repower": { "name": "Repower PoE port {port}" } }
+  }
+}

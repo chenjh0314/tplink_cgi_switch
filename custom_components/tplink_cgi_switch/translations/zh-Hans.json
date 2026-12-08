@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "添加 TP-Link PoE 交换机",
+        "description": "支持 TL-SE2106P / TL-SE2106PB 等老式 CGI 交换机。密码可填明文或已加密串。",
+        "data": {
+          "name": "名称",
+          "host": "主机地址（如 http://<设备地址>）",
+          "username": "用户名（通常 <管理员账号>）",
+          "password": "密码（明文或已加密均可）",
+          "update_interval": "更新间隔（秒）"
+        }
+      }
+    },
+    "error": {}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "重新设定交换机",
+        "data": {
+          "name": "名称",
+          "host": "主机地址（如 http://<设备地址>）",
+          "username": "用户名（通常 <管理员账号>）",
+          "password": "密码（明文或已加密均可）",
+          "update_interval": "更新间隔（秒）"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "poe_port": { "name": "PoE 端口 {port}" }
+    },
+    "button": {
+      "poe_repower": { "name": "PoE 端口 {port} 重新上电" }
+    }
+  }
+}
